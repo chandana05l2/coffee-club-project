@@ -1,0 +1,143 @@
+.auth-container {
+    background-image: url('https://img.freepik.com/free-vector/coffee-love-foam-with-beans-cartoon-icon-illustration_138676-2575.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: "Arial", sans-serif;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #a0522d; 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.auth-tabs {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.auth-tabs button {
+  padding: 10px 20px;
+  margin: 0 5px;
+  font-size: 16px;
+  border: none;
+  background-color: #ccc;
+  cursor: pointer;
+}
+
+.auth-tabs .active {
+  background-color: #141515;
+  color: white;
+}
+
+.auth-form {
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-form h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #0b0b0b;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #030303;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.auth-btn {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  font-size: 16px;
+  color: white;
+  background-color: #090909;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background-color: #0055a5;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+/* Login.css */
+
+.auth-container {
+  padding: 20px;
+}
+
+.auth-form {
+  width: 100%;
+}
+
+.auth-tabs button {
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.auth-btn {
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.user-table {
+  margin-top: 20px;
+}
+
+.user-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-table th, .user-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.user-table button {
+  margin-right: 5px;
+  padding: 5px 10px;
+}
+
+.edit-form {
+  margin-top: 20px;
+}
+
+.edit-form input {
+  margin-bottom: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+

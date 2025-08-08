@@ -1,0 +1,40 @@
+/* About.css */
+
+/* About Page Container */
+.about-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  margin-top: 4rem;
+}
+
+/* Image Styling */
+.about-image {
+  flex: 1;
+  max-width: 50%;
+  margin-right: 20px;
+  border-radius: 8px;
+}
+
+/* Text Section Styling */
+.about-text {
+  flex: 1;
+  max-width: 50%;
+  margin-left: 20px;
+  text-align: justify;
+}
+
+@media (max-width: 600px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image,
+  .about-text {
+    max-width: 100%;
+    margin: 0;
+  }
+}
